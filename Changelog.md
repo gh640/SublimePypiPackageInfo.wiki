@@ -1,3 +1,7 @@
+## 3.0.0
+
+- Added support for `requirements.txt` (finally!).
+
 ## 2.1.0
 
 - Added support for `pyproject.toml` ([Poetry](https://github.com/sdispater/poetry)).
